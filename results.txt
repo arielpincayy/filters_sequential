@@ -1,0 +1,16 @@
+[CPU rgb2gray] Tiempo de ejecución: 2.682587 ms
+[CPU Sobel] Tiempo: 37.416685 ms
+[CPU GaussianBlur] Tiempo total: 416.238549 ms
+------------------------------------------------------
+[CPU rgb2gray] Tiempo de ejecución: 6.596571 ms
+[CPU Sobel] Tiempo: 96.766720 ms
+[CPU GaussianBlur] Tiempo total: 1082.379539 ms
+------------------------------------------------------
+[CPU rgb2gray] Tiempo de ejecución: 14.684339 ms
+[CPU Sobel] Tiempo: 217.495377 ms
+[CPU GaussianBlur] Tiempo total: 2341.821352 ms
+------------------------------------------------------
+[CPU rgb2gray] Tiempo de ejecución: 26.532729 ms
+[CPU Sobel] Tiempo: 387.503522 ms
+[CPU GaussianBlur] Tiempo total: 3872.571701 ms
+------------------------------------------------------
