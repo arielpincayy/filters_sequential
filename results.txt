@@ -1,16 +1,28 @@
-[CPU rgb2gray] Tiempo de ejecución: 2.682587 ms
-[CPU Sobel] Tiempo: 37.416685 ms
-[CPU GaussianBlur] Tiempo total: 416.238549 ms
+[CPU rgb2gray] Tiempo de ejecución: 0.105238 ms
+[CPU Sobel] Tiempo: 1.988937 ms
+[CPU GaussianBlur] Tiempo total: 23.029703 ms
 ------------------------------------------------------
-[CPU rgb2gray] Tiempo de ejecución: 6.596571 ms
-[CPU Sobel] Tiempo: 96.766720 ms
-[CPU GaussianBlur] Tiempo total: 1082.379539 ms
+[CPU rgb2gray] Tiempo de ejecución: 3.316682 ms
+[CPU Sobel] Tiempo: 49.120369 ms
+[CPU GaussianBlur] Tiempo total: 426.437419 ms
 ------------------------------------------------------
-[CPU rgb2gray] Tiempo de ejecución: 14.684339 ms
-[CPU Sobel] Tiempo: 217.495377 ms
-[CPU GaussianBlur] Tiempo total: 2341.821352 ms
+[CPU rgb2gray] Tiempo de ejecución: 8.882450 ms
+[CPU Sobel] Tiempo: 127.919525 ms
+[CPU GaussianBlur] Tiempo total: 1271.637958 ms
 ------------------------------------------------------
-[CPU rgb2gray] Tiempo de ejecución: 26.532729 ms
-[CPU Sobel] Tiempo: 387.503522 ms
-[CPU GaussianBlur] Tiempo total: 3872.571701 ms
+[CPU rgb2gray] Tiempo de ejecución: 19.869225 ms
+[CPU Sobel] Tiempo: 276.997808 ms
+[CPU GaussianBlur] Tiempo total: 2930.992905 ms
+------------------------------------------------------
+[CPU rgb2gray] Tiempo de ejecución: 35.552554 ms
+[CPU Sobel] Tiempo: 506.100437 ms
+[CPU GaussianBlur] Tiempo total: 5049.194192 ms
+------------------------------------------------------
+[CPU rgb2gray] Tiempo de ejecución: 55.328684 ms
+[CPU Sobel] Tiempo: 783.648387 ms
+[CPU GaussianBlur] Tiempo total: 7926.775493 ms
+------------------------------------------------------
+[CPU rgb2gray] Tiempo de ejecución: 80.363185 ms
+[CPU Sobel] Tiempo: 1132.634799 ms
+[CPU GaussianBlur] Tiempo total: 11634.926897 ms
 ------------------------------------------------------
